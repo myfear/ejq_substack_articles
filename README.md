@@ -19,6 +19,10 @@ Each folder in this repository matches an article from the Substack and includes
 - ⚙️ Quarkus configurations and Dev Services integration
 - 📦 Maven projects you can run locally with Podman, Ollama, PostgreSQL, etc.
 
+## Moved examples
+
+The [AI writing detector](https://github.com/myfear/the-main-thread/tree/main/ai-detector) now lives in The Main Thread repository. See the [Java 25 tutorial](https://www.the-main-thread.com/p/ai-writing-detector-quarkus-langchain4j-java) or browse the [original example](https://github.com/myfear/ejq_substack_articles/tree/678407b1a57822ea7500bbf8c46cf6d4d8312758/ai-detector).
+
 ## Build Status
 
 <!-- BUILD_BADGES_START -->
@@ -26,7 +30,6 @@ Each folder in this repository matches an article from the Substack and includes
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | **age-everywhere** | - | - | - | Article | ![age-everywhere](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/myfear/ejq_substack_articles/badges/age-everywhere.json) |
 | **ai-design-critic** | - | - | - | Article | ![ai-design-critic](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/myfear/ejq_substack_articles/badges/ai-design-critic.json) |
-| **ai-detector** | - | - | - | Article | ![ai-detector](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/myfear/ejq_substack_articles/badges/ai-detector.json) |
 | **[ai-document-assistant](https://github.com/myfear/ejq_substack_articles/tree/main/ai-document-assistant)** | 21 | 3.29.4 | - | [Article](https://www.the-main-thread.com/p/quarkus-langchain4j-ai-document-assistant) | ![ai-document-assistant](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/myfear/ejq_substack_articles/badges/ai-document-assistant.json) |
 | **ai-dungeon-master** | - | - | - | Article | ![ai-dungeon-master](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/myfear/ejq_substack_articles/badges/ai-dungeon-master.json) |
 | **ai-email-simulator** | - | - | - | Article | ![ai-email-simulator](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/myfear/ejq_substack_articles/badges/ai-email-simulator.json) |
